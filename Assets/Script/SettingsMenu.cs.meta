@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: f0cb82dcd5b8b8e42afacb3493263928
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - audioMixer: {fileID: 24100000, guid: 2f152f28d26c62d4884508e956fc38c6, type: 2}
+  - resolutionDropdown: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
